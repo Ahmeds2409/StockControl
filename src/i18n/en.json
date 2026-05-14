@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "dashboard":        "Dashboard",
+    "inventory":        "Inventory",
+    "customers":        "Customers",
+    "invoices":         "Invoices",
+    "sales_returns":    "Sales Returns",
+    "suppliers":        "Suppliers",
+    "purchase_orders":  "Purchase Orders",
+    "purchase_returns": "Purchase Returns",
+    "cash":             "Cash",
+    "reports":          "Reports",
+    "settings":         "Settings"
+  },
+  "common": {
+    "save":"Save","cancel":"Cancel","edit":"Edit","delete":"Delete",
+    "add":"Add","search":"Search","export":"Export","loading":"Loading...",
+    "sign_out":"Sign out","language":"Language"
+  }
+}
